@@ -1,0 +1,20 @@
+# Ambientes e cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Dados operacionais e bancos locais
+data/*
+!data/base_demonstracao_estoque.xlsx
+*.sqlite
+*.db
+*.pdf
+*.xlsx
+!data/base_demonstracao_estoque.xlsx
+
+# Segredos e arquivos locais
+.env
+.env.*
+!.env.example
